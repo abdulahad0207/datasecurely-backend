@@ -36,7 +36,6 @@ app.add_middleware(
     allow_origins=[
         "https://datasecurely.netlify.app",
         "http://localhost:8911",
-        "*",  # TODO: remove "*" once your custom domain is live
     ],
     allow_methods=["POST", "GET"],
     allow_headers=["*"],
